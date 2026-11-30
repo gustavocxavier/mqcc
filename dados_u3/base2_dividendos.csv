@@ -1,0 +1,166 @@
+empresa,ticker,setor,dividendos,lucro_liquido,patrimonio_liquido,receita_liquida,caixa,ativo_total,divida_total,payout,roe,margem_liquida
+Umuarama Empreendimentos,UMUA3,Tecnologia,26.57,39.61,1031.81,2808.08,212.53,2275.7,1097.61,0.67,0.04,0.01
+Horizonte Holding,HORI4,Energia,2.28,3.45,78.46,46.04,6.33,122.71,34.44,0.66,0.04,0.07
+Estrela Empreendimentos,ESTR3,Utilidades,19.98,43.72,434.75,364.68,218.36,879.84,221.11,0.46,0.1,0.12
+Quartzo Brasil,QUAR4,Consumo Cíclico,4.03,9.34,118.23,100.81,26.67,211.32,46.25,0.43,0.08,0.09
+Bandeirante Group,BAND3,Saúde,0.91,1.13,287.65,162.59,73.25,573.35,134.16,0.8,0.0,0.01
+Jaguar Corporação,JAGU4,Saúde,27.19,103.23,354.96,737.68,46.23,583.53,231.3,0.26,0.29,0.14
+Orion S.A.,ORIO3,Utilidades,2.29,3.34,36.9,285.13,23.67,183.33,42.06,0.69,0.09,0.01
+Guararapes S.A.,GUAR4,Bens Industriais,6.62,7.54,134.92,141.98,69.16,410.23,145.52,0.88,0.06,0.05
+Orion Holding,ORIO3,Tecnologia,20.85,81.51,289.82,719.98,60.74,713.43,173.58,0.26,0.28,0.11
+Ipiranga Participações,IPIR4,Tecnologia,1095.11,2499.72,29978.7,46988.36,12881.94,77390.96,29500.61,0.44,0.08,0.05
+Delta S.A.,DELT3,Utilidades,66.03,81.6,1175.52,1156.87,350.02,2906.23,477.52,0.81,0.07,0.07
+Rio Verde S.A.,RIOV4,Utilidades,0.63,3.05,22.38,37.5,5.24,61.78,27.67,0.21,0.14,0.08
+Litoral Holding,LITO3,Energia,11.22,45.88,310.26,276.84,52.64,730.89,114.84,0.24,0.15,0.17
+Ipiranga Brasil,IPIR4,Materiais Básicos,416.93,1282.24,12647.6,10670.44,2698.32,28600.58,6294.6,0.33,0.1,0.12
+Pampa Corporação,PAMP3,Consumo Cíclico,10.36,25.09,357.78,205.1,34.13,679.8,337.23,0.41,0.07,0.12
+Zênite Empreendimentos,ZÊNI4,Saúde,1.86,3.69,88.23,73.52,8.56,184.91,67.7,0.5,0.04,0.05
+Vertente Group,VERT3,Energia,127.46,253.79,1414.47,2679.88,178.01,4936.45,1543.53,0.5,0.18,0.09
+Jaguar Holding,JAGU4,Tecnologia,49.88,338.76,1568.49,3262.85,785.72,4004.05,815.66,0.15,0.22,0.1
+Horizonte S.A.,HORI4,Energia,4.47,9.24,395.89,832.68,131.36,960.74,205.76,0.48,0.02,0.01
+Rio Verde Indústria,RIOV3,Consumo Cíclico,71.53,159.04,1393.84,2085.2,508.85,3157.73,1270.78,0.45,0.11,0.08
+Marajó Participações,MARA3,Consumo Cíclico,20.08,41.61,1570.6,4205.17,432.23,4299.91,712.71,0.48,0.03,0.01
+Delta Holding,DELT4,Utilidades,6.02,14.01,118.58,107.12,36.47,212.05,91.24,0.43,0.12,0.13
+Farol Participações,FARO3,Consumo Cíclico,60.71,195.88,2692.97,2006.89,566.34,6269.55,2018.06,0.31,0.07,0.1
+Ipiranga S.A.,IPIR4,Consumo não Cíclico,50.16,225.31,522.83,2545.24,170.62,2268.66,756.29,0.22,0.43,0.09
+Tapajós Group,TAPA3,Consumo Cíclico,15.26,104.21,696.15,1032.64,206.21,1704.17,613.38,0.15,0.15,0.1
+Xingu S.A.,XING4,Utilidades,10.91,24.73,142.67,235.88,125.96,776.52,229.25,0.44,0.17,0.1
+Farol Brasil,FARO3,Consumo Cíclico,25.67,61.25,531.83,1287.83,195.33,1441.77,393.66,0.42,0.12,0.05
+Xingu Empreendimentos,XING4,Energia,25.56,48.69,2243.68,3450.86,606.35,4924.07,1086.44,0.53,0.02,0.01
+Farol Corporação,FARO3,Materiais Básicos,17.61,71.4,423.47,638.96,141.42,1321.04,351.86,0.25,0.17,0.11
+Ipiranga Holding,IPIR4,Materiais Básicos,6.07,13.26,131.95,181.89,62.83,405.19,148.59,0.46,0.1,0.07
+Xingu Holding,XING3,Bens Industriais,71.08,88.14,1874.17,558.87,357.47,2767.97,908.83,0.81,0.05,0.16
+Cordilheira Group,CORD4,Energia,26.71,49.72,489.01,367.55,65.39,930.64,99.28,0.54,0.1,0.14
+Delta Participações,DELT3,Saúde,141.35,361.13,2729.54,5805.58,88.04,8804.05,1557.84,0.39,0.13,0.06
+Farol Group,FARO4,Bens Industriais,11.24,24.41,177.36,739.46,99.38,671.57,282.01,0.46,0.14,0.03
+Umuarama Corporação,UMUA3,Utilidades,0.98,6.58,19.4,59.83,8.99,134.81,23.19,0.15,0.34,0.11
+Bandeirante S.A.,BAND4,Utilidades,20.06,75.77,302.73,679.42,67.02,653.26,304.47,0.26,0.25,0.11
+Quartzo Empreendimentos,QUAR3,Bens Industriais,121.79,506.42,1968.66,4499.87,126.3,3038.8,1140.83,0.24,0.26,0.11
+Ipiranga Corporação,IPIR4,Energia,7.94,29.97,152.06,334.91,130.26,973.66,174.42,0.27,0.2,0.09
+Tapajós Indústria,TAPA3,Consumo Cíclico,131.15,1283.8,1340.58,5738.44,803.49,3731.65,74.63,0.1,0.96,0.22
+Jaguar Indústria,JAGU4,Bens Industriais,6.9,25.07,243.26,242.14,53.84,617.35,339.44,0.28,0.1,0.1
+Jaguar Group,JAGU3,Consumo Cíclico,277.83,547.27,736.6,5053.5,764.87,3298.11,752.99,0.51,0.74,0.11
+Nordeste Empreendimentos,NORD4,Tecnologia,14.45,34.5,306.9,229.46,5.63,562.55,254.12,0.42,0.11,0.15
+Zênite S.A.,ZÊNI3,Materiais Básicos,103.58,440.53,1766.21,5166.1,503.13,4173.86,1548.74,0.24,0.25,0.09
+Vertente Participações,VERT4,Bens Industriais,5.63,14.55,466.59,351.58,126.14,940.2,197.4,0.39,0.03,0.04
+Katu Empreendimentos,KATU3,Consumo não Cíclico,1596.53,3221.82,19632.91,27324.34,2920.54,42792.78,12081.39,0.5,0.16,0.12
+Orion Group,ORIO4,Saúde,6.51,13.44,127.88,222.93,22.41,562.17,161.86,0.48,0.11,0.06
+Serrano Holding,SERR3,Consumo não Cíclico,64.52,78.97,8368.53,15646.03,1634.42,23165.77,4905.44,0.82,0.01,0.01
+Litoral S.A.,LITO4,Consumo não Cíclico,0.71,1.4,28.0,77.56,16.61,62.23,19.2,0.51,0.05,0.02
+Cordilheira Corporação,CORD3,Consumo não Cíclico,3.46,6.6,87.24,82.21,12.58,308.03,49.79,0.52,0.08,0.08
+Jaguar Brasil,JAGU4,Consumo Cíclico,134.59,1257.93,1645.37,6904.63,160.85,4841.64,1350.77,0.11,0.76,0.18
+Guararapes Empreendimentos,GUAR3,Consumo Cíclico,163.45,459.47,1614.54,6300.75,429.81,4481.93,1880.24,0.36,0.28,0.07
+Bandeirante Empreendimentos,BAND3,Saúde,297.19,1807.25,7986.17,9679.56,1876.13,15843.95,2617.72,0.16,0.23,0.19
+Marajó Empreendimentos,MARA4,Utilidades,154.95,425.46,726.78,4388.88,227.36,1652.84,596.48,0.36,0.59,0.1
+Marajó Group,MARA3,Tecnologia,2.01,6.19,41.28,51.54,7.96,89.6,41.49,0.33,0.15,0.12
+Serrano Corporação,SERR4,Consumo não Cíclico,2.27,7.92,152.69,70.01,71.2,322.9,124.2,0.29,0.05,0.11
+Nordeste Group,NORD4,Tecnologia,18.13,78.71,503.59,767.69,97.0,1241.61,158.06,0.23,0.16,0.1
+Farol Indústria,FARO3,Consumo não Cíclico,7.18,20.59,487.44,375.78,62.69,975.88,265.41,0.35,0.04,0.05
+Marajó Brasil,MARA4,Consumo não Cíclico,20.77,33.67,163.96,386.14,135.4,663.47,100.29,0.62,0.21,0.09
+Serrano Group,SERR3,Consumo Cíclico,6.96,17.41,54.57,140.26,35.28,214.18,96.9,0.4,0.32,0.12
+Serrano Indústria,SERR4,Saúde,52.21,185.92,4710.48,2575.88,881.38,8705.23,3433.87,0.28,0.04,0.07
+Zênite Corporação,ZÊNI4,Energia,0.86,7.46,6.48,57.79,2.3,41.83,16.02,0.11,1.15,0.13
+Rio Verde Group,RIOV3,Bens Industriais,5.2,40.62,192.76,251.5,100.87,586.53,122.76,0.13,0.21,0.16
+Guararapes Participações,GUAR4,Energia,2.46,7.18,117.94,136.24,30.19,203.66,39.52,0.34,0.06,0.05
+Vertente Indústria,VERT4,Bens Industriais,19.58,63.97,231.04,270.16,53.36,607.06,15.46,0.31,0.28,0.24
+Estrela Brasil,ESTR3,Consumo não Cíclico,5.53,16.04,492.29,812.87,184.39,1510.72,545.71,0.34,0.03,0.02
+Litoral Brasil,LITO4,Materiais Básicos,3729.89,7470.25,16877.86,40092.19,2146.11,29246.56,5761.44,0.5,0.44,0.19
+Litoral Corporação,LITO3,Bens Industriais,34.23,64.28,767.26,2654.55,195.71,2337.04,670.32,0.53,0.08,0.02
+Nordeste Corporação,NORD4,Consumo não Cíclico,0.37,0.33,634.02,972.44,143.35,1434.39,374.78,1.13,0.0,0.0
+Pampa Participações,PAMP3,Materiais Básicos,15.37,90.41,1197.72,1221.26,209.11,2703.9,627.49,0.17,0.08,0.07
+Serrano S.A.,SERR4,Energia,10.51,26.35,342.8,476.17,171.08,905.99,138.83,0.4,0.08,0.06
+Horizonte Group,HORI3,Energia,35.16,243.94,416.91,2075.45,179.95,859.89,251.81,0.14,0.59,0.12
+Nordeste Holding,NORD4,Materiais Básicos,1.97,3.97,89.25,145.89,29.81,282.36,87.03,0.5,0.04,0.03
+Quartzo S.A.,QUAR3,Materiais Básicos,1.64,3.17,135.68,228.13,22.56,209.73,76.83,0.52,0.02,0.01
+Cordilheira Brasil,CORD4,Consumo não Cíclico,206.29,447.03,3345.05,6611.75,1274.1,7004.01,3588.06,0.46,0.13,0.07
+Delta Corporação,DELT3,Tecnologia,3.85,35.65,30.88,253.43,26.27,287.03,75.42,0.11,1.15,0.14
+Guararapes Brasil,GUAR4,Consumo não Cíclico,10.7,85.89,239.88,437.18,29.19,527.16,168.12,0.12,0.36,0.2
+Alfa Holding,ALFA3,Saúde,18.96,65.46,286.18,317.34,53.43,365.41,99.43,0.29,0.23,0.21
+Horizonte Indústria,HORI4,Consumo Cíclico,29.06,220.53,248.2,871.23,212.8,1718.46,442.65,0.13,0.89,0.25
+Serrano Empreendimentos,SERR3,Energia,5.97,47.66,258.84,384.5,32.73,806.65,210.44,0.13,0.18,0.12
+Horizonte Corporação,HORI4,Energia,0.47,0.19,308.65,81.29,79.62,584.05,182.53,2.45,0.0,0.0
+Rio Verde Brasil,RIOV3,Consumo Cíclico,11.84,25.95,175.84,183.73,90.95,513.91,238.89,0.46,0.15,0.14
+Delta Empreendimentos,DELT4,Consumo Cíclico,0.28,1.94,2.05,12.12,3.53,25.58,3.77,0.15,0.95,0.16
+Cordilheira S.A.,CORD3,Utilidades,0.18,0.45,12.08,29.83,7.29,77.51,17.06,0.41,0.04,0.01
+Umuarama Indústria,UMUA3,Utilidades,14.84,46.48,1159.54,1178.07,120.29,2316.78,681.16,0.32,0.04,0.04
+Nordeste Participações,NORD4,Consumo não Cíclico,2.97,7.84,205.16,212.62,90.01,558.6,266.02,0.38,0.04,0.04
+Katu Brasil,KATU3,Bens Industriais,568.92,4015.88,6052.34,16680.06,1791.18,12485.31,5946.84,0.14,0.66,0.24
+Litoral Indústria,LITO4,Utilidades,199.87,320.27,4606.25,2290.78,1051.83,8959.69,3107.26,0.62,0.07,0.14
+Estrela Corporação,ESTR3,Materiais Básicos,32.73,57.29,1887.19,726.99,319.25,3290.77,1138.08,0.57,0.03,0.08
+Marajó S.A.,MARA4,Bens Industriais,11.94,44.39,378.96,558.88,8.07,807.01,232.89,0.27,0.12,0.08
+Ipiranga Empreendimentos,IPIR3,Materiais Básicos,10.6,18.83,142.27,249.26,35.23,400.84,84.22,0.56,0.13,0.08
+Bandeirante Indústria,BAND4,Tecnologia,62.13,205.82,675.44,1297.94,76.94,1237.92,201.36,0.3,0.3,0.16
+Pampa Indústria,PAMP4,Utilidades,5.33,11.27,574.95,318.88,116.09,1218.47,271.22,0.47,0.02,0.04
+Marajó Indústria,MARA3,Saúde,1.13,9.96,12.27,79.87,2.96,97.96,35.06,0.11,0.81,0.12
+Nordeste S.A.,NORD4,Energia,286.98,419.6,1969.9,3481.64,520.18,3795.05,1629.05,0.68,0.21,0.12
+Ipiranga Group,IPIR3,Utilidades,92.56,103.39,913.37,1288.91,122.6,3166.51,1016.44,0.9,0.11,0.08
+Nordeste Indústria,NORD4,Energia,62.23,246.37,497.15,2277.54,11.12,1112.13,442.98,0.25,0.5,0.11
+Farol Empreendimentos,FARO3,Saúde,0.54,1.77,139.52,284.22,76.35,398.05,117.89,0.3,0.01,0.01
+Litoral Participações,LITO4,Materiais Básicos,75.39,350.93,1695.07,3296.86,651.37,3075.15,244.1,0.21,0.21,0.11
+Nordeste Brasil,NORD3,Bens Industriais,2.05,5.9,173.3,291.42,20.52,306.7,19.51,0.35,0.03,0.02
+Cordilheira Participações,CORD4,Saúde,1.72,12.17,36.35,83.63,14.82,93.76,27.87,0.14,0.33,0.15
+Umuarama Group,UMUA3,Bens Industriais,4.41,15.33,150.97,410.67,126.62,817.37,472.94,0.29,0.1,0.04
+Rio Verde Empreendimentos,RIOV3,Utilidades,1.68,9.4,102.49,156.4,37.25,237.56,10.46,0.18,0.09,0.06
+Delta Brasil,DELT4,Bens Industriais,23.95,61.62,574.2,778.64,202.89,1410.98,575.83,0.39,0.11,0.08
+Bandeirante Brasil,BAND3,Consumo não Cíclico,1.9,8.18,57.03,73.38,21.92,176.46,80.5,0.23,0.14,0.11
+Vertente Holding,VERT4,Consumo Cíclico,14.34,62.07,456.26,662.07,25.06,737.39,266.2,0.23,0.14,0.09
+Xingu Indústria,XING4,Bens Industriais,1.96,5.66,89.74,107.97,32.23,201.13,25.08,0.35,0.06,0.05
+Katu Holding,KATU3,Utilidades,3.5,19.98,50.25,101.07,7.12,144.65,54.28,0.18,0.4,0.2
+Alfa Group,ALFA3,Bens Industriais,20.3,37.25,673.39,256.53,114.33,1204.9,229.8,0.54,0.06,0.15
+Litoral Empreendimentos,LITO4,Utilidades,15.45,117.54,124.91,819.35,15.61,1561.33,184.76,0.13,0.94,0.14
+Tapajós Participações,TAPA3,Utilidades,35.0,120.23,525.62,988.33,66.59,1383.27,466.79,0.29,0.23,0.12
+Pampa Group,PAMP4,Utilidades,3.34,28.78,86.7,111.43,6.29,141.17,35.81,0.12,0.33,0.26
+Guararapes Holding,GUAR3,Tecnologia,2.25,2.5,83.42,153.33,13.39,218.92,72.52,0.9,0.03,0.02
+Alfa Empreendimentos,ALFA3,Materiais Básicos,175.72,563.43,4928.75,7206.17,1699.54,10410.53,2151.93,0.31,0.11,0.08
+Pampa Brasil,PAMP4,Consumo não Cíclico,6.95,37.09,115.59,237.03,40.9,221.3,68.36,0.19,0.32,0.16
+Orion Brasil,ORIO3,Bens Industriais,7.26,51.29,255.05,289.12,85.61,411.23,162.79,0.14,0.2,0.18
+Alfa Participações,ALFA4,Utilidades,360.35,1507.43,8820.27,17477.49,902.06,16434.0,7846.98,0.24,0.17,0.09
+Guararapes Group,GUAR3,Utilidades,12.72,22.09,426.41,883.05,58.12,689.47,305.15,0.58,0.05,0.03
+Tapajós Holding,TAPA4,Utilidades,122.1,417.32,1313.53,2804.79,841.84,3795.2,1484.78,0.29,0.32,0.15
+Pampa Holding,PAMP3,Bens Industriais,32.89,84.0,1433.33,626.71,290.69,2769.97,681.32,0.39,0.06,0.13
+Vertente Corporação,VERT4,Saúde,0.88,4.99,22.85,42.37,16.28,69.2,14.08,0.18,0.22,0.12
+Horizonte Participações,HORI3,Tecnologia,22.75,234.94,821.89,1547.17,351.85,2876.21,357.97,0.1,0.29,0.15
+Vertente Brasil,VERT4,Consumo Cíclico,185.38,558.16,3398.01,3407.98,456.63,4872.88,305.92,0.33,0.16,0.16
+Horizonte Empreendimentos,HORI3,Energia,0.22,0.78,6.97,8.34,3.02,20.11,7.86,0.28,0.11,0.09
+Quartzo Group,QUAR4,Consumo não Cíclico,2.01,2.62,320.26,1036.43,116.57,818.35,339.02,0.77,0.01,0.0
+Pampa Empreendimentos,PAMP3,Saúde,14.15,34.42,745.14,561.39,289.41,1840.53,287.88,0.41,0.05,0.06
+Tapajós Corporação,TAPA4,Tecnologia,16.36,41.74,450.57,717.45,132.96,1336.4,252.71,0.39,0.09,0.06
+Ipiranga Indústria,IPIR3,Materiais Básicos,38.21,279.13,1014.72,1417.92,500.74,2942.85,1232.93,0.14,0.28,0.2
+Zênite Group,ZÊNI4,Utilidades,0.46,2.46,29.09,53.29,17.51,82.31,18.54,0.19,0.08,0.05
+Marajó Corporação,MARA3,Materiais Básicos,6.91,20.09,30.76,120.63,23.81,184.22,84.33,0.34,0.65,0.17
+Orion Participações,ORIO4,Utilidades,10.17,22.55,245.48,812.26,28.16,459.82,61.46,0.45,0.09,0.03
+Alfa Brasil,ALFA3,Consumo Cíclico,146.17,448.78,6997.14,2712.33,1740.73,16054.51,3293.53,0.33,0.06,0.17
+Marajó Holding,MARA4,Energia,59.03,169.14,4793.03,7235.21,75.84,7583.7,1514.45,0.35,0.04,0.02
+Umuarama Holding,UMUA3,Energia,350.78,1025.82,5066.59,6528.1,655.8,9699.34,2737.8,0.34,0.2,0.16
+Rio Verde Holding,RIOV4,Consumo não Cíclico,7.75,31.98,120.56,327.68,3.55,354.95,69.0,0.24,0.27,0.1
+Zênite Brasil,ZÊNI3,Saúde,1.65,6.74,149.04,137.58,64.11,357.91,7.16,0.24,0.05,0.05
+Estrela Participações,ESTR4,Bens Industriais,287.01,727.1,6800.78,13087.74,916.59,13130.98,2412.33,0.39,0.11,0.06
+Katu Corporação,KATU3,Energia,0.78,3.05,56.37,30.02,11.97,76.72,26.53,0.25,0.05,0.1
+Umuarama Participações,UMUA4,Consumo Cíclico,4.09,11.16,52.52,167.09,17.31,229.84,87.5,0.37,0.21,0.07
+Xingu Participações,XING3,Consumo Cíclico,13.21,69.07,678.77,595.22,86.43,1177.68,175.91,0.19,0.1,0.12
+Jaguar S.A.,JAGU4,Materiais Básicos,1.1,3.2,162.11,163.07,130.58,518.23,208.62,0.34,0.02,0.02
+Serrano Brasil,SERR3,Saúde,7.41,42.37,232.26,242.05,35.09,829.78,427.31,0.17,0.18,0.18
+Estrela Indústria,ESTR4,Materiais Básicos,3.01,10.97,36.36,99.21,25.97,116.46,60.7,0.27,0.3,0.11
+Farol S.A.,FARO3,Utilidades,6.26,42.93,77.58,377.84,33.95,257.73,73.03,0.15,0.55,0.11
+Orion Empreendimentos,ORIO4,Consumo Cíclico,26.37,134.98,215.02,441.25,38.23,557.85,324.35,0.2,0.63,0.31
+Jaguar Participações,JAGU3,Energia,535.07,1629.48,4181.69,7175.01,2372.08,10610.44,4954.98,0.33,0.39,0.23
+Alfa S.A.,ALFA4,Utilidades,1.1,6.12,50.7,81.95,9.91,150.81,29.9,0.18,0.12,0.07
+Guararapes Corporação,GUAR3,Saúde,8.1,20.92,264.49,171.34,58.52,446.89,21.96,0.39,0.08,0.12
+Quartzo Participações,QUAR4,Tecnologia,143.02,521.25,2831.17,8337.18,665.52,8885.45,3151.98,0.27,0.18,0.06
+Orion Corporação,ORIO3,Consumo Cíclico,0.06,0.21,80.08,107.86,2.53,252.66,109.74,0.3,0.0,0.0
+Bandeirante Participações,BAND4,Materiais Básicos,55.21,241.63,535.75,1906.61,123.38,1254.2,345.87,0.23,0.45,0.13
+Vertente Empreendimentos,VERT3,Utilidades,6.23,18.24,86.75,123.27,36.84,265.8,25.06,0.34,0.21,0.15
+Serrano Participações,SERR4,Consumo Cíclico,20.82,60.17,711.63,513.53,166.8,929.99,307.43,0.35,0.08,0.12
+Estrela Holding,ESTR3,Consumo Cíclico,5.34,21.29,100.55,417.92,48.06,291.57,54.29,0.25,0.21,0.05
+Pampa S.A.,PAMP3,Utilidades,252.21,996.04,772.57,4444.63,155.14,1509.3,307.51,0.25,1.29,0.22
+Delta Indústria,DELT4,Consumo Cíclico,42.88,73.75,328.36,1069.45,77.61,828.46,221.59,0.58,0.22,0.07
+Bandeirante Holding,BAND3,Materiais Básicos,1.17,3.25,27.72,25.33,5.0,43.09,10.47,0.36,0.12,0.13
+Katu Participações,KATU4,Bens Industriais,28.55,135.02,160.23,1411.14,299.46,1827.51,720.81,0.21,0.84,0.1
+Vertente S.A.,VERT3,Consumo não Cíclico,20.09,50.74,212.01,248.29,18.2,498.65,166.67,0.4,0.24,0.2
+Cordilheira Holding,CORD4,Utilidades,46.08,152.28,1411.04,1375.11,515.43,2693.68,1184.35,0.3,0.11,0.11
+Zênite Indústria,ZÊNI4,Saúde,195.81,474.88,3741.44,3775.59,986.3,5285.14,1905.95,0.41,0.13,0.13
+Estrela Group,ESTR3,Bens Industriais,15.29,73.78,429.16,574.23,80.51,750.9,298.15,0.21,0.17,0.13
+Katu Indústria,KATU4,Consumo Cíclico,9.21,16.71,170.42,235.11,52.54,264.09,105.08,0.55,0.1,0.07
+Rio Verde Corporação,RIOV3,Saúde,3.34,9.56,298.03,320.67,23.01,567.4,193.1,0.35,0.03,0.03
+Tapajós S.A.,TAPA4,Energia,123.89,193.49,2408.27,2923.22,817.55,7121.36,2555.65,0.64,0.08,0.07
+Katu S.A.,KATU3,Bens Industriais,6.16,14.79,301.84,384.7,57.66,532.42,253.39,0.42,0.05,0.04
