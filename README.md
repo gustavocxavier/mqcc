@@ -102,7 +102,18 @@ Outras atividades formativas podem ser usadas para praticar e acompanhar a apren
 7. [Regressão Linear Multipla](https://colab.research.google.com/drive/1u8z9o2wJ2U5pwsxNu1qE2ayfck59w6KP?usp=sharing)
 8. [Diagnóstico do Modelo](https://github.com/gustavocxavier/mqcc/blob/main/codigos/unidade2_regressao_linear_graficos_diagnostico.ipynb)
 
-> Todos os notebooks estão disponíveis em português brasileiro e preservam um link para a versão original.
+### Trabalho Aplicado da Unidade III (Google Colab)
+
+Escolha **uma** das quatro bases abaixo, clique em **Abrir no Colab** e salve uma cópia no seu Google Drive (**Arquivo → Salvar uma cópia no Drive**) antes de editar:
+
+| Base | Tema | Notebook guiado | Dados (CSV) |
+| --- | --- | --- | --- |
+| Base 1 | Endividamento Empresarial | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gustavocxavier/mqcc/blob/main/codigos/unidade3/MQCC_U3_Base1_Endividamento_Aluno.ipynb) · [GitHub](https://github.com/gustavocxavier/mqcc/blob/main/codigos/unidade3/MQCC_U3_Base1_Endividamento_Aluno.ipynb) | [`base1_endividamento.csv`](dados_u3/base1_endividamento.csv) |
+| Base 2 | Política de Dividendos | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gustavocxavier/mqcc/blob/main/codigos/unidade3/MQCC_U3_Base2_Dividendos_Aluno.ipynb) · [GitHub](https://github.com/gustavocxavier/mqcc/blob/main/codigos/unidade3/MQCC_U3_Base2_Dividendos_Aluno.ipynb) | [`base2_dividendos.csv`](dados_u3/base2_dividendos.csv) |
+| Base 3 | Valor de Mercado (Market-to-Book) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gustavocxavier/mqcc/blob/main/codigos/unidade3/MQCC_U3_Base3_Valor_de_Mercado_Aluno.ipynb) · [GitHub](https://github.com/gustavocxavier/mqcc/blob/main/codigos/unidade3/MQCC_U3_Base3_Valor_de_Mercado_Aluno.ipynb) | [`base3_valor_de_mercado.csv`](dados_u3/base3_valor_de_mercado.csv) |
+| Base 4 | Mercado de Capitais e CAPM | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gustavocxavier/mqcc/blob/main/codigos/unidade3/MQCC_U3_Base4_CAPM_Aluno.ipynb) · [GitHub](https://github.com/gustavocxavier/mqcc/blob/main/codigos/unidade3/MQCC_U3_Base4_CAPM_Aluno.ipynb) | [`base4_mercado_macro.csv`](dados_u3/base4_mercado_macro.csv) |
+
+> Os notebooks das Unidades I e II estão em português brasileiro e preservam o link para a versão original; os notebooks da Unidade III foram preparados especificamente para as bases didáticas da pasta [`dados_u3`](https://github.com/gustavocxavier/mqcc/tree/main/dados_u3).
 
 ---
 
